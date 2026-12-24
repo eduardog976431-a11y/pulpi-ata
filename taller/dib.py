@@ -20,6 +20,7 @@ def tz(c,col,g=9,b=TI):
 def ov(c,x,y,a,b,r=0):
     c.save();c.translate(x,y);c.rotate(r);c.scale(a,b);c.new_sub_path();c.arc(0,0,1,0,2*pi);c.restore()
 def txt(c,s,x,y,tam,col=(1,1,1),esc=1,rot=0):
+    if esc<.02:return
     c.save();c.translate(x,y);c.rotate(rot);c.scale(esc,esc);c.select_font_face('Lilita One');c.set_font_size(tam)
     e=c.text_extents(s);k=min(1,980/max(1,e[2]));c.scale(k,k);c.move_to(-e[2]/2-e[0],-e[1]/2);c.text_path(s)
     c.set_line_join(C.LINE_JOIN_ROUND);c.set_source_rgb(*TI);c.set_line_width(tam*.2);c.stroke_preserve();c.set_source_rgb(*col);c.fill();c.restore()
