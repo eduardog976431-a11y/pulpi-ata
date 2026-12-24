@@ -1,18 +1,15 @@
 from dib import *;import dib
 N='04-caja'
-AN=[('gato','¡Miau! ¡Miau!','Cat','Es un gato',1.35),('perro','¡Guau! ¡Guau!','Dog','Es un perro',.95),('vaca','¡Muuuu!','Cow','Es una vaca',.75),('pato','¡Cuac! ¡Cuac! ¡Cuac!','Duck','Es un pato',1.45)]
+AN=[('gato','¡Miau, miau!','Cat',1.35),('perro','¡Guau, guau!','Dog',.95),('vaca','¡Muuuu!','Cow',.75),('pato','¡Cuac, cuac!','Duck',1.45)]
 def guion():
     from voz import Guion
-    g=Guion();g.pon('titulo',txt='¿QUIÉN ESTÁ|EN LA CAJA?')
-    g.habla('n','¡Alguien se metió en la caja de Pulpiñata!',.2);g.habla('p','¿Quién será?',.2)
-    for i,(k,s,en,es,to) in enumerate(AN):
-        g.pon('tiembla',i=i,son='golpe');g.pon('fin_titulo');g.habla('a',s,.2,libre=True,tono=to)
-        g.habla('n','¿Quién hace así?' if i%2==0 else '¿Ya sabes quién es?',.15);g.turno()
-        g.pon('abre',.45,i=i,k=k,son='sube pop');g.habla('n',es,.1);g.palabra(en,.5)
-        g.pon('cierra',.45,i=i,son='baja');g.pon('limpia')
-    g.pon('tiembla',i=4,son='golpe');g.habla('n','¡Todavía hay alguien más!',.2);g.habla('a','¡Ja ja ja ja!',.2,tono=1.9)
-    g.pon('abre',.5,i=4,k='bebe',son='sube pop');g.habla('n','¡Es un bebé Pulpiñata!',.1);g.palabra('Baby',.3);g.habla('p','¡Se parece a mí!',1)
-    g.mezcla(N,bpm=120,tr_=-3)
+    g=Guion();g.en(0);g.pon('titulo',txt='¿QUIÉN ESTÁ|EN LA CAJA?');g.en(.1);g.pon('tiembla',i=0,son='golpe');g.en(.4);g.habla('n','¿Quién está en la caja?')
+    for i,(k,s,en,to) in enumerate(AN):
+        s0=2.5+4*i;g.en(s0);g.pon('fin_titulo');g.pon('tiembla',i=i,son='golpe');g.habla('a',s,.05,libre=True,tono=to)
+        g.en(s0+2);g.pon('abre',i=i,k=k,son='pop');g.canto(en,[s0+2,s0+3],[0,1],dice='A '+en.lower());g.en(s0+3.75);g.pon('cierra',i=i,son='golpe');g.en(s0+3.95);g.pon('limpia')
+    g.en(18.5);g.pon('tiembla',i=4,son='golpe');g.habla('n','¡Falta uno!')
+    g.en(20);g.pon('abre',i=4,k='bebe',son='pop');g.canto('Baby',[20,21],[0,1],dice='A baby');g.en(22);g.habla('n','¡Un bebé Pulpiñata!',.35)
+    g.mezcla(N,bpm=120,tr_=-3,ritmo=True)
 def animal(c,k,x,y,t):
     c.save();c.translate(x,y);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND)
     if k=='bebe':
@@ -46,7 +43,7 @@ def animal(c,k,x,y,t):
     c.restore()
 def cuadro(c,t):
     ab=ult('abre',t);ci=ult('cierra',t);ti=ult('tiembla',t);i=ti['i'] if ti else 0
-    fondo(c,t,(1,2,0,3,4)[i]);sx,sy=respira(t);b=ab if ab and not(ci and ci['t']>ab['t']) else None
+    fondo(c,t,(1,2,0,3,4)[i]);sx,sy=respira(t);bt=.035*(1-(t%.5)/.5)**2;sy-=bt;sx+=bt;b=ab if ab and not(ci and ci['t']>ab['t']) else None
     su=.12*math.exp(-(t-b['t'])*4)*cos((t-b['t'])*20) if b else 0
     pulpi(c,540,745,t,sx*.86*(1-su),sy*.86*(1+su),max(hablando(t),.8 if b and t-b['t']<.6 else 0),0,(.15*sin(t*2),.95 if not b else .55),0,parpadea(t))
     X,Y=540,1560;w,h=250,330

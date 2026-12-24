@@ -1,29 +1,23 @@
 from dib import *;import dib
 N='05-boton'
-BT=[('big',RO,'Big','¡Se hizo grande!'),('small',AZ,'Small','¡Ahora es chiquito!'),('up',(.25,.75,.45),'Up','¡Se fue para arriba!'),('down',AM,'Down','¡Y para abajo!'),('fast',(1,.5,.15),'Fast','¡Rápido, rápido!'),('slow',(.63,.3,.9),'Slow','¡Des pa cio!')]
+BT=[('big',RO,'Big'),('small',AZ,'Small'),('up',(.25,.75,.45),'Up'),('down',AM,'Down'),('fast',(1,.5,.15),'Fast'),('slow',(.63,.3,.9),'Slow')]
 def guion():
     from voz import Guion
-    g=Guion();g.pon('titulo',txt='¡NO TOQUES|ESE BOTÓN!');g.pon('boton',i=0)
-    g.habla('n','¡Pulpiñata, no toques ese botón!',.15);g.habla('p','Nada más uno.',.2)
-    for i,(k,_,en,es) in enumerate(BT):
-        g.pon('boton',i=i);g.t+=.35;g.pon('aprieta',.15,i=i,son='golpe');g.pon('fin_titulo')
-        g.pon('modo',.6,k=k,son={'big':'sube','small':'baja','up':'sube','down':'baja boing','fast':'sube','slow':'baja'}[k])
-        g.habla('n',es,.1);g.palabra(en,.4,dice='It is big!' if en=='Big' else None)
-        if i%2:g.habla('n','¡Dilo tú!',.1);g.turno()
-        g.pon('limpia');
-        if k in('small','slow','down'):g.pon('modo',.45,k='normal',son='pop')
-    g.habla('p','¡Otra vez, todos juntos!',.3)
-    for i in(0,1,2,3):
-        g.pon('boton',i=i);g.pon('aprieta',i=i,son='golpe');g.pon('modo',.15,k=BT[i][0],son='pop');g.palabra(BT[i][2],.45,dice='So big!' if i==0 else None)
-    g.pon('limpia');g.pon('modo',.3,k='normal');g.habla('p','Uno más.',.15);g.pon('boton',i=0);g.pon('aprieta',.1,i=0,son='golpe')
-    g.pon('modo',.7,k='enorme',son='sube sube');g.habla('n','¡No! ¡Demasiado big!',.2);g.habla('p','¡Uy!',.9)
-    g.mezcla(N,bpm=126,tr_=5)
+    g=Guion();g.en(0);g.pon('titulo',txt='¡NO TOQUES|ESE BOTÓN!');g.pon('boton',i=0);g.en(.15);g.habla('n','¡No toques ese botón!')
+    for i,(k,_,en) in enumerate(BT):
+        s=2.5+3*i;g.en(s-.35);g.pon('boton',i=i);g.en(s);g.pon('aprieta',i=i,son='golpe');g.pon('fin_titulo')
+        g.pon('modo',k=k,son={'big':'sube','small':'baja','up':'sube','down':'baja boing','fast':'sube','slow':'baja'}[k])
+        g.canto(en,[s+.5,s+1.5],[0,1],dice={'Up':'Up','Down':'Down'}.get(en,'So '+en.lower()));g.en(s+2.3);g.pon('limpia')
+        if k in('small','down','slow'):g.pon('modo',k='normal',son='pop')
+    g.en(20.4);g.pon('boton',i=0);g.habla('p','Uno más.');g.en(21.5);g.pon('aprieta',i=0,son='golpe');g.pon('modo',k='enorme',son='sube sube')
+    g.en(22);g.habla('n','¡Muy, muy big!',.9)
+    g.mezcla(N,bpm=120,tr_=5,ritmo=True)
 ES={'normal':(1,0),'big':(1.32,0),'small':(.38,0),'up':(.9,-330),'down':(1,0),'fast':(.9,0),'slow':(.9,0),'enorme':(2.9,350)}
 def cuadro(c,t):
     m=[e for e in dib.EV if e['tipo']=='modo' and e['t']<=t];k=m[-1]['k'] if m else 'normal';k0=m[-2]['k'] if len(m)>1 else 'normal';dt=t-m[-1]['t'] if m else 9
     b=ult('boton',t) or dict(t=0,i=0);i=b['i'];fondo(c,t,(0,3,2,4,1,5)[i])
     u=reb(dt/.8) if k not in('down',) else min(1,(dt/.3)**2);A,B=ES[k0],ES[k];s=A[0]+(B[0]-A[0])*u;y=A[1]+(B[1]-A[1])*u
-    sx,sy=respira(t);x=540;inc=0
+    sx,sy=respira(t);bt=.035*(1-(t%.5)/.5)**2;sy-=bt;sx+=bt;x=540;inc=0
     if k=='down' and dt>.3:z=.35*math.exp(-(dt-.3)*6)*cos((dt-.3)*20);sy-=z;sx+=z
     if k=='up':y+=22*sin(t*3)
     if k=='fast':x=540+190*sin(dt*11)*cl(dt*3);inc=.16*cos(dt*11)

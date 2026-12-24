@@ -5,7 +5,12 @@
 
 ## Reglas
 - Cada episodio lleva historia, chiste y final propios. No repetir plantilla cambiando palabras.
-- 30 a 60 segundos, vertical, 3 a 6 palabras en inglés, y una pausa para que el niño repita.
+- **15 a 25 segundos**, vertical, 3 a 6 palabras en inglés. (24 dic 2026: en YouTube, los 10 videos más vistos de 'partes de la cara' duran 13 a 22 s casi todos; el de 52 M dura 22 s.)
+- El problema se ve en el primer segundo. Una palabra nueva cada 3 o 4 s, dicha 2 veces a ritmo (120 bpm). El final conecta con el inicio.
+- Título que sea una pregunta y diga el tema ("¿De qué color es la hoja?" de Pepo el Capibara: 1.3 M; canales casi iguales sin gancho: 1 a 26 vistas).
+- Más de un minuto solo cuando TikTok ya pueda pagar (10,000 seguidores).
+- Antes de publicar: `python3 oye.py NN-tema` debe dar 0 alertas. Una palabra suelta corta se puede oír mal ("dog"): usar "a dog", "so big".
+- `canta()` cambia las notas pero deforma las palabras: no usarla para vocabulario.
 - Siempre marcado como contenido para niños.
 
 ## Episodios
