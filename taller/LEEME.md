@@ -3,6 +3,28 @@
 - Cada episodio es un `epNN_tema.py` con `guion()` y `cuadro(c,t)`. Se corre: `python3 epNN_tema.py voz`, luego `hoja` (vista previa en PNG), luego `video` (sale en `../videos`).
 - Voces: `n` narradora, `p` Pulpiñata, `e` inglés, `a` animales. La consola muestra lo que un lector automático entendió: las palabras en inglés deben salir bien antes de publicar.
 
+## Instruccion del dueño, 26 dic 2026 (manda sobre lo anterior y sobre mensajes programados mas viejos)
+"De cada vez que subes un video, analiza los de la competencia y mejora el video para el siguiente", y respetar siempre las reglas de YouTube.
+**El episodio 5 se publica en su version corta (05b). No subir 05-boton.mp4.** Antes de subir cualquier cosa, revisar que no este ya en YouTube y en TikTok.
+
+Ciclo de cada dia, UN video a la vez (no hacer lotes de 3 iguales):
+1. Subir el video del dia (maximo 1 diario en YouTube) y su version de TikTok.
+2. Leer los numeros de los anteriores: vistas, cuanto lo terminan, suscriptores y seguidores.
+3. Ver 5 videos de la competencia del tema siguiente (ingles para niños en español, Shorts): duracion, primer segundo, titulo, vistas, que hacen ellos que nosotros no. Mirar la estrategia; no copiar personajes, guion, musica ni dibujos. Si no se pueden ver las vistas, decirlo y no inventarlas.
+4. Anotar abajo, en "Bitacora", una cosa aprendida y UN cambio para el siguiente video. Un cambio por video, para saber que funciono.
+5. Hacer el siguiente video con ese cambio y programarlo.
+
+## Reglas de YouTube que no se rompen (paginas de ayuda revisadas el 26 dic 2026)
+- Pedir que se suscriban o den like SI esta permitido (support.google.com/youtube/answer/3399767). Prohibido: comprar vistas o suscriptores, sub4sub, premios a cambio, y videos cuyo unico fin sea pedir suscripciones.
+- Contenido de plantilla o repetido en serie no gana dinero (answer/1311392). Por eso la invitacion va **en 1 de cada 3 videos, no en todos**, y cambian la historia, el escenario, la estructura y el final.
+- Calidad para niños (answer/10774223): enseñar de verdad lo que promete el titulo, historia clara con inicio, medio y final, audio claro. Evitar lo confuso, lo sensacionalista y rellenar de palabras clave.
+- Nada de personajes angustiados: el problema de Pulpiñata es chistoso, breve y se resuelve. Nada peligroso que un niño pueda imitar.
+- Siempre "creado para niños". Sin personajes, musica ni marcas de otros.
+- Si una idea cae en duda con estas reglas, no se publica y se le avisa al dueño.
+
+## Bitacora
+- 26 dic: lo corto retiene mas (17 s = 24 % lo termina; 55 s = 3 %). Cambio en el 5: 15 s y cierre "este boton si". Medir si el cierre hace que se salgan.
+
 ## Reglas
 - Cada episodio lleva historia, chiste y final propios. No repetir plantilla cambiando palabras.
 - **15 a 25 segundos**, vertical, 3 a 6 palabras en inglés. (24 dic 2026: en YouTube, los 10 videos más vistos de 'partes de la cara' duran 13 a 22 s casi todos; el de 52 M dura 22 s.)
@@ -17,7 +39,7 @@
 TikTok, porcentaje que lo termina: 17 s = 24 %, 20 s = 12 %, 24 s = 5 %, 55 s = 3 %. YouTube: 34 vistas en 4 videos, 0 suscriptores. Son pocos datos: volver a medir y corregir esto.
 - **Durar 14 a 18 segundos** (antes 15 a 25). 3 o 4 palabras en ingles, no 6.
 - El primer cambio fuerte pasa antes de 2 s. Lo que mejor retiene es un problema que le pasa a Pulpiñata (perdio la cara, los colores); adivinar retuvo menos.
-- **Cierre de 2 a 3 s que invita, y que sea parte del chiste** de ese episodio, distinto cada vez (en el 5, el ultimo boton es SUSCRIBETE). Nada de "dale like y suscribete" pegado al final. Dos versiones: YouTube dice "Suscribete" y TikTok dice "Siguenos" (variable RED=tiktok, ver ep05b_boton_corto.py).
+- **Cuando toque invitar (1 de cada 3 videos), cierre de 2 a 3 s que sea parte del chiste** de ese episodio, distinto cada vez (en el 5, el ultimo boton es SUSCRIBETE). Nada de "dale like y suscribete" pegado al final. Dos versiones: YouTube dice "Suscribete" y TikTok dice "Siguenos" (variable RED=tiktok, ver ep05b_boton_corto.py).
 - No prometer premios ni presionar a los niños por un like o una suscripcion. En la descripcion se le habla a los papas.
 - Descripcion: primera linea util para papas y luego "Suscribete para aprender ingles jugando". Maximo 3 hashtags.
 - Mirar en cada ciclo: porcentaje que lo termina, suscriptores y seguidores ganados. Si el cierre baja mucho la retencion, acortarlo.
