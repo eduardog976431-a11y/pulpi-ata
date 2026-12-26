@@ -7,7 +7,7 @@ def guion():
     g=Guion();g.en(0);g.pon('titulo',txt='¡SIN COLORES!');g.en(.05);g.habla('n','¡Se quedó sin colores!')
     for i,(en,_) in enumerate(K):
         s=1.75+2.5*i;g.en(s-.58);g.pon('gota',i=i);g.en(s-.26);g.pon('fin_titulo');g.pon('mancha',i=i,son='pop')
-        g.canto(en,[s,s+1],[0,1],i=i,dice='So blue' if en=='Blue' else en);g.en(s+1.9);g.pon('limpia')
+        g.canto(en,[s,s+1],[0,1],i=i,dice='So '+en.lower());g.en(s+1.9);g.pon('limpia')
     g.en(14.2);g.habla('n','¿Cuál es tu color favorito?');g.en(16.2);g.pon('estornudo',son='achu boing');g.en(17.2)
     g.mezcla(N,bpm=120,tr_=2,ritmo=True)
 def mez(a,b,u):return tuple(p+(q-p)*u for p,q in zip(a,b))
