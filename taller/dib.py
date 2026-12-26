@@ -79,8 +79,10 @@ def bicho(c,b,x,y,t):
     c.restore()
 def cuerpo(c):
     c.move_to(0,-285);c.curve_to(235,-285,300,-215,300,0);c.curve_to(300,215,235,275,0,275);c.curve_to(-235,275,-300,215,-300,0);c.curve_to(-300,-215,-235,-285,0,-285);c.close_path()
-def pulpi(c,x,y,t,sx=1,sy=1,boca=0,risa=0,mira=(0,0),triste=0,cierra=0,gris=0,incl=0,pz={}):
-    g=lambda k:tuple(v*(1-gris)+(.75+.1*(k[0]-.5))*gris for v in k)
+def pulpi(c,x,y,t,sx=1,sy=1,boca=0,risa=0,mira=(0,0),triste=0,cierra=0,gris=0,incl=0,pz={},sin_=()):
+    def g(k):
+        h=1 if k in sin_ else gris
+        return tuple(v*(1-h)+(.75+.1*(k[0]-.5))*h for v in k)
     ov(c,x,y+285+140*sy,390*sx,42*min(1,sy+.2));c.set_source_rgba(*TI,.18);c.fill()
     c.save();c.translate(x,y+280);c.rotate(incl);c.scale(sx,sy);c.translate(0,-280);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND)
     def tent(P,g0,g1,f):

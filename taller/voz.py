@@ -103,7 +103,7 @@ class Guion:
         for i,(t,g) in enumerate(zip(ts,grados)):
             k=1.0+.03*g;n=int(len(x)*SR/r/k);y=np.interp(np.linspace(0,len(x)-1,n),np.arange(len(x)),x);y=y/abs(y).max()*.9
             s.tr.append((t-.05,y,q));s.ev.append(dict(t=t,d=n/SR,tipo='voz',q=q,canta=1))
-            if letrero:s.ev.append(dict(t=t,d=0,tipo='palabra',txt=txt.upper(),son=None if i else 'ding',**k_))
+            if letrero:s.ev.append(dict(t=t,d=0,tipo='palabra',txt=txt.upper(),**k_))
         s.t=ts[-1]+ult
     def turno(s):
         s.pon('turno')
