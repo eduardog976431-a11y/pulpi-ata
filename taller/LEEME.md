@@ -13,9 +13,18 @@
 - `canta()` cambia las notas pero deforma las palabras: no usarla para vocabulario.
 - Siempre marcado como contenido para niños.
 
+## Ajustes del 26 dic 2026 (con numeros reales)
+TikTok, porcentaje que lo termina: 17 s = 24 %, 20 s = 12 %, 24 s = 5 %, 55 s = 3 %. YouTube: 34 vistas en 4 videos, 0 suscriptores. Son pocos datos: volver a medir y corregir esto.
+- **Durar 14 a 18 segundos** (antes 15 a 25). 3 o 4 palabras en ingles, no 6.
+- El primer cambio fuerte pasa antes de 2 s. Lo que mejor retiene es un problema que le pasa a Pulpiñata (perdio la cara, los colores); adivinar retuvo menos.
+- **Cierre de 2 a 3 s que invita, y que sea parte del chiste** de ese episodio, distinto cada vez (en el 5, el ultimo boton es SUSCRIBETE). Nada de "dale like y suscribete" pegado al final. Dos versiones: YouTube dice "Suscribete" y TikTok dice "Siguenos" (variable RED=tiktok, ver ep05b_boton_corto.py).
+- No prometer premios ni presionar a los niños por un like o una suscripcion. En la descripcion se le habla a los papas.
+- Descripcion: primera linea util para papas y luego "Suscribete para aprender ingles jugando". Maximo 3 hashtags.
+- Mirar en cada ciclo: porcentaje que lo termina, suscriptores y seguidores ganados. Si el cierre baja mucho la retencion, acortarlo.
+
 ## Episodios
 1. Colores (estornuda y pierde sus colores)
 2. Números 1 a 6 (cosquillas y dulces)
 3. Cara: eye, nose, mouth (se le cae la cara)
 4. Animales: cat, dog, cow, duck, baby (quién está en la caja)
-5. Contrarios: big, small, up, down, fast, slow (el botón)
+5. Contrarios: big, small, up, fast (el botón; se publica la version corta 05b)
