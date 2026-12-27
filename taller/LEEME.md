@@ -24,6 +24,7 @@ Ciclo de cada dia, UN video a la vez (no hacer lotes de 3 iguales):
 
 ## Bitacora
 - 26 dic: lo corto retiene mas (17 s = 24 % lo termina; 55 s = 3 %). Cambio en el 5: 15 s y cierre "este boton si". Medir si el cierre hace que se salgan.
+- 27 dic: TikTok: colores 198 vistas (25 % lo termina), cara 141 (12 %), caja 98 (3 %), cosquillas 94 (3 %), boton recien subido. YouTube 36 en total. Competencia de frutas (YouTube, ordenado por vistas): Hermanos Balp 1.5 M, 25 s; Pinkfong helado 7.5 M, 18 s; del ultimo mes, Back To School 685 mil, 31 s, y Peekaboo Friends 435 mil, 42 s (corta la fruta). Lo que hacen: fruta grande y brillante desde el primer cuadro. Solo se vieron titulos, vistas, duracion y miniaturas, no los videos completos. UN cambio en el 6: final que se conecta con el inicio (otro hipo), para que se repita solo. Sin invitacion a suscribirse (toca en 1 de cada 3).
 
 ## Reglas
 - Cada episodio lleva historia, chiste y final propios. No repetir plantilla cambiando palabras.
@@ -50,3 +51,4 @@ TikTok, porcentaje que lo termina: 17 s = 24 %, 20 s = 12 %, 24 s = 5 %, 55 s = 
 3. Cara: eye, nose, mouth (se le cae la cara)
 4. Animales: cat, dog, cow, duck, baby (quién está en la caja)
 5. Contrarios: big, small, up, fast (el botón; se publica la version corta 05b)
+6. Frutas: apple, banana, orange, grapes (hipo: le sale una fruta en la nariz). **Sale el 28 dic 2026.** Lo programa el chat de Lalo; antes de subir, revisar que no este ya.

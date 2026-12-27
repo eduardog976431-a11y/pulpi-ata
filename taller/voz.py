@@ -53,7 +53,9 @@ def achu():
     u=lin(.5);return .5*np.random.randn(len(u))*np.exp(-u*9)*np.clip(u*60,0,1)
 def sube(a=300,b=1200,d=.5):
     u=lin(d);return .25*np.sin(2*np.pi*(a*u+(b-a)*u*u/2/d))*np.sin(np.pi*u/d)
-SON={'pop':pop,'ding':lambda:ding()*.3,'boing':boing,'eructo':eruc,'achu':achu,'sube':sube,'baja':lambda:sube(1200,250),'tic':lambda:pop(700)*.5,'golpe':lambda:pop(120)*1.6}
+def hip():
+    u=lin(.16);return .42*np.sin(2*np.pi*(240*u+1900*u*u))*np.sin(np.pi*u/.16)**.6
+SON={'hip':hip,'pop':pop,'ding':lambda:ding()*.3,'boing':boing,'eructo':eruc,'achu':achu,'sube':sube,'baja':lambda:sube(1200,250),'tic':lambda:pop(700)*.5,'golpe':lambda:pop(120)*1.6}
 def bombo():
     u=lin(.22);return .38*np.sin(2*np.pi*(48*u+9*(1-np.exp(-u*28))))*np.exp(-u*14)
 def palma():
