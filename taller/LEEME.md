@@ -14,6 +14,21 @@ Ciclo de cada dia, UN video a la vez (no hacer lotes de 3 iguales):
 4. Anotar abajo, en "Bitacora", una cosa aprendida y UN cambio para el siguiente video. Un cambio por video, para saber que funciono.
 5. Hacer el siguiente video con ese cambio y programarlo.
 
+## Ganchos (28 dic 2026: el dueño pidio agregarlos, aprendidos de creadores)
+Fuentes: Jenny Hoyos (Shorts, Creator Science y blog de YouTube), guia interna de MrBeast, investigacion de Blue's Clues y Disney Research, AIR Media-Tech (canales infantiles). Leidas en resumen, no los videos completos.
+Reglas para TODOS los episodios:
+1. El gancho se entiende sin sonido y en 1 segundo: dibujo + texto + voz dicen lo mismo a la vez. Nada quieto en el primer segundo.
+2. Primero lo mas raro; el final se deja ver o se promete antes del segundo 3 ("falta uno...", "el ultimo es el peor").
+3. Entre palabra y palabra va un "pero": algo sale mal o cambia. No una lista de "y luego otro".
+4. El primer cuadro cumple lo que promete el titulo y la portada.
+5. Pausa corta para que el niño conteste ("¿cual es?") y luego la respuesta. Una sola por Short; varias en los largos.
+6. El final regresa al inicio para que se vea otra vez.
+7. Escribir 5 ganchos por episodio, escoger el mejor y anotar cual tipo se uso. No engañar: lo prometido tiene que pasar.
+Tipos para ir rotando: FALTA ALGO ("¡Le falta un ojo!"), NO LO HAGAS ("¡No lo despiertes!"), CREO QUE ME EQUIVOQUE ("Esto NO es un perro"), CUENTA REGRESIVA ("Tiene 3 y se le cae 1"), RETO AL PAPA ("¿Tu peque adivina antes que tu?", solo TikTok).
+Proximos ganchos propuestos (uno por episodio): 08 "¡Se le perdieron los brazos!" (partes del cuerpo, se va armando, con invitacion dentro del chiste); 09 "¡No lo despiertes!" (sonidos/animales, cada uno mas ruidoso); 10 "Esto NO es un perro" (animales equivocados que se corrigen); 11 "¡La caja se abrio sola!" (segunda parte de la caja, abre en el segundo 0).
+YouTube: titulos tranquilos, sin palabras completas en mayusculas, primero lo que buscan los papas. Listas por tema. Video largo cuando el dueño lo apruebe.
+Medir: cuantos siguen en el segundo 3 (meta 70 %, lo mejor hoy es 63 %) y en el 10 (meta 40 %, hoy 34 %).
+
 ## Reglas de YouTube que no se rompen (paginas de ayuda revisadas el 26 dic 2026)
 - Pedir que se suscriban o den like SI esta permitido (support.google.com/youtube/answer/3399767). Prohibido: comprar vistas o suscriptores, sub4sub, premios a cambio, y videos cuyo unico fin sea pedir suscripciones.
 - Contenido de plantilla o repetido en serie no gana dinero (answer/1311392). Por eso la invitacion va **en 1 de cada 3 videos, no en todos**, y cambian la historia, el escenario, la estructura y el final.
