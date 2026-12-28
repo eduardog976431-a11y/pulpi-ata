@@ -25,6 +25,7 @@ Ciclo de cada dia, UN video a la vez (no hacer lotes de 3 iguales):
 ## Bitacora
 - 26 dic: lo corto retiene mas (17 s = 24 % lo termina; 55 s = 3 %). Cambio en el 5: 15 s y cierre "este boton si". Medir si el cierre hace que se salgan.
 - 27 dic: TikTok: colores 198 vistas (25 % lo termina), cara 141 (12 %), caja 98 (3 %), cosquillas 94 (3 %), boton recien subido. YouTube 36 en total. Competencia de frutas (YouTube, ordenado por vistas): Hermanos Balp 1.5 M, 25 s; Pinkfong helado 7.5 M, 18 s; del ultimo mes, Back To School 685 mil, 31 s, y Peekaboo Friends 435 mil, 42 s (corta la fruta). Lo que hacen: fruta grande y brillante desde el primer cuadro. Solo se vieron titulos, vistas, duracion y miniaturas, no los videos completos. UN cambio en el 6: final que se conecta con el inicio (otro hipo), para que se repita solo. Sin invitacion a suscribirse (toca en 1 de cada 3).
+- 28 dic: TikTok 736 vistas (caja 260 y 2 seguidores nuevos, colores 201, cara 142, cosquillas 96, boton 37); YouTube 37 y 0 suscriptores. Boton: solo 10 % lo termina contra 25 % de colores, con pocas vistas. Aprendido: en el segundo 3 ya se fue entre 37 % y 53 % en TODOS los videos; el problema es el arranque. Competencia de figuras (YouTube, ultimo año, por vistas): Kid Learn 597 mil, 15 s; Tia Tully 100 mil, 38 s; Magic Tree 60 mil, 19 s; Kids English by Firoj 31 mil, 22 s; Stay Little 41 mil, 15 s. Casi todos son listas sin historia, con la figura grande y el nombre arriba. Solo se vieron titulo, vistas, duracion y miniatura. UN cambio en el 7: CERO introduccion; el ojo ya es cuadrado en el cuadro 1 y la primera palabra sale en 0.5 s. Medir cuantos siguen en el segundo 3 (referencia: colores 63 %).
 
 ## Reglas
 - Cada episodio lleva historia, chiste y final propios. No repetir plantilla cambiando palabras.
@@ -51,4 +52,5 @@ TikTok, porcentaje que lo termina: 17 s = 24 %, 20 s = 12 %, 24 s = 5 %, 55 s = 
 3. Cara: eye, nose, mouth (se le cae la cara)
 4. Animales: cat, dog, cow, duck, baby (quién está en la caja)
 5. Contrarios: big, small, up, fast (el botón; se publica la version corta 05b)
-6. Frutas: apple, banana, orange, grapes (hipo: le sale una fruta en la nariz). **Sale el 28 dic 2026.** Lo programa el chat de Lalo; antes de subir, revisar que no este ya.
+6. Frutas: apple, banana, orange, grapes (hipo: le sale una fruta en la nariz). Publicado el 28 dic 2026.
+7. Figuras: square, triangle, star, heart, circle (cada parpadeo le cambia la forma del ojo). **Sale el 29 dic 2026.** Lo programa el chat de Lalo; antes de subir, revisar que no este ya.
