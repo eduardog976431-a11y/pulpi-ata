@@ -75,6 +75,7 @@ HORA: despues del 09, probar TikTok entre 7 y 8 de la noche durante 3 dias sin c
   YouTube: de 34 vistas con origen conocido, 23 son de busqueda, 6 de la pagina del canal y solo 4 del feed de Shorts. No es que se salgan: casi no lo muestran. En colores y cosquillas ven 30 a 34 %, mas que en TikTok con el mismo cosquillas (15 %).
   **CAMBIO PARA EL 08 (uno solo): una cosa incompleta desde el cuadro 1 que cada palabra va completando, y el final se ve hasta el ultimo segundo.**
   **TITULOS DE YOUTUBE desde el 07: primero lo que un papa buscaria, despues el chiste.** Para el 07: "Figuras en inglés para niños ⭐ ¿Qué le pasó a su ojo? | Pulpiñata". En TikTok el texto sigue empezando por el chiste.
+- 29 dic: TikTok 787 vistas (caja 262, colores 201, cara 142, cosquillas 96, hipo 49, boton 37), 2 seguidores; YouTube 38 y 0 suscriptores. Hipo a 24 h: 16 % lo termina, 59 % sigue en el segundo 3 y 20 % en el 10; mejor que boton (9 / 57 / 16) y peor que colores (25 / 63 / 33). Los dos ultimos arrancaron con menos vistas que los primeros. Aprendido (audio): el rebote tapaba el final de las palabras; los efectos van entre palabras, nunca antes de que acabe la voz. Competencia de partes del cuerpo (YouTube, ultimo año): MaMaMi 138 M, 21 s, "partes del dinosaurio" (compara el cuerpo con el de un animal); Kid Learn 6.7 M, 20 s; Mat Mat 2.5 M, 30 s; Surbhi 700 mil, 16 s. Solo titulo, vistas, duracion y miniatura. UN cambio en el 8: algo incompleto que se va armando, con contador de lo que falta.
 
 ## Reglas
 - Cada episodio lleva historia, chiste y final propios. No repetir plantilla cambiando palabras.
@@ -102,4 +103,5 @@ TikTok, porcentaje que lo termina: 17 s = 24 %, 20 s = 12 %, 24 s = 5 %, 55 s = 
 4. Animales: cat, dog, cow, duck, baby (quién está en la caja)
 5. Contrarios: big, small, up, fast (el botón; se publica la version corta 05b)
 6. Frutas: apple, banana, orange, grapes (hipo: le sale una fruta en la nariz). Publicado el 28 dic 2026.
-7. Figuras: square, triangle, star, heart, circle (cada parpadeo le cambia la forma del ojo). **Sale el 29 dic 2026.** Lo programa el chat de Lalo; antes de subir, revisar que no este ya.
+7. Figuras: square, triangle, star, heart, circle (cada parpadeo le cambia la forma del ojo). Publicado el 29 dic 2026, sin introduccion.
+8. Cuerpo: 2 arms, 6 legs, 1 mouth (se desarmo; cada parte cae primero en mal lugar; la cuarta pieza que falta eres tu: invitacion). **Sale el 30 dic 2026.** Lo programa el chat de Lalo; antes de subir, revisar que no este ya.

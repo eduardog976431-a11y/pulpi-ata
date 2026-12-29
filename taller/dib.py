@@ -79,11 +79,12 @@ def bicho(c,b,x,y,t):
     c.restore()
 def cuerpo(c):
     c.move_to(0,-285);c.curve_to(235,-285,300,-215,300,0);c.curve_to(300,215,235,275,0,275);c.curve_to(-235,275,-300,215,-300,0);c.curve_to(-300,-215,-235,-285,0,-285);c.close_path()
-def pulpi(c,x,y,t,sx=1,sy=1,boca=0,risa=0,mira=(0,0),triste=0,cierra=0,gris=0,incl=0,pz={},sin_=()):
+def pulpi(c,x,y,t,sx=1,sy=1,boca=0,risa=0,mira=(0,0),triste=0,cierra=0,gris=0,incl=0,pz={},sin_=(),mb={},so=0):
     def g(k):
         h=1 if k in sin_ else gris
         return tuple(v*(1-h)+(.75+.1*(k[0]-.5))*h for v in k)
-    ov(c,x,y+285+140*sy,390*sx,42*min(1,sy+.2));c.set_source_rgba(*TI,.18);c.fill()
+    # mb: lugar de 'brazos' y 'piernas' = (acercar x, mover y, escala y) o None para quitarlos; so: baja o sube la sombra
+    ov(c,x,y+so+285+140*sy,390*sx,42*min(1,sy+.2));c.set_source_rgba(*TI,.18);c.fill()
     c.save();c.translate(x,y+280);c.rotate(incl);c.scale(sx,sy);c.translate(0,-280);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND)
     def tent(P,g0,g1,f):
         n=30;pts=[]
@@ -93,10 +94,12 @@ def pulpi(c,x,y,t,sx=1,sy=1,boca=0,risa=0,mira=(0,0),triste=0,cierra=0,gris=0,in
         for i,(q,r,s) in enumerate(pts):ov(c,q,r,s,s);tz(c,g((RO,AM,AZ,BL)[(i//4+f)%4]),0)
         q,r,s=pts[-1];ov(c,q,r,12,12);tz(c,BL,0)
     j=risa*sin(t*32)*16
-    for i,a in enumerate((-230,-145,-50,50,145,230)):
-        o=sin(t*3+i*1.3)*9+j*(-1)**i;tent(((a*.75,220),(a*.9,320),(a*1.05+o,350),(a*1.25+o,392-abs(o)*.6)),40,30,i)
-    for q in(-1,1):
-        s=sin(t*2.6+q)*18+risa*sin(t*30)*34;tent(((q*250,130),(q*350,215),(q*430,190),(q*425,70+s-risa*90+triste*170)),42,30,1 if q>0 else 2)
+    mp=mb.get('piernas',(0,0,1));ma=mb.get('brazos',(0,0,1))
+    for i,a in enumerate((-230,-145,-50,50,145,230) if mp else ()):
+        c.save();c.translate(mp[0]*(1 if a>0 else -1),mp[1]);c.scale(1,mp[2] if abs(mp[2])>.05 else .05)
+        o=sin(t*3+i*1.3)*9+j*(-1)**i;tent(((a*.75,220),(a*.9,320),(a*1.05+o,350),(a*1.25+o,392-abs(o)*.6)),40,30,i);c.restore()
+    for q in((-1,1) if ma else ()):
+        c.save();c.translate(ma[0]*q,ma[1]);c.scale(1,ma[2] if abs(ma[2])>.05 else .05);s=sin(t*2.6+q)*18+risa*sin(t*30)*34;tent(((q*250,130),(q*350,215),(q*430,190),(q*425,70+s-risa*90+triste*170)),42,30,1 if q>0 else 2);c.restore()
     for q,rr,hh in((-1,-.55,0),(1,.55,0),(0,0,-28)):
         c.save();c.translate(q*225,-225+hh-(30 if q==0 else 0));c.rotate(rr+sin(t*3)*.03)
         for k,cc in((-1,RO),(0,AM),(1,AZ)):
