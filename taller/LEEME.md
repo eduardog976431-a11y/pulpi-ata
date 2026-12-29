@@ -29,6 +29,24 @@ Proximos ganchos propuestos (uno por episodio): 08 "¡Se le perdieron los brazos
 YouTube: titulos tranquilos, sin palabras completas en mayusculas, primero lo que buscan los papas. Listas por tema. Video largo cuando el dueño lo apruebe.
 Medir: cuantos siguen en el segundo 3 (meta 70 %, lo mejor hoy es 63 %) y en el 10 (meta 40 %, hoy 34 %).
 
+## Lo que muestran los canales que pegan (29 dic 2026, visto en YouTube: titulos, portadas, vistas y duracion; los videos no se pudieron reproducir)
+- **Adivinar es lo que mas pega.** Lya Lya Boom (173 mil suscriptores), serie "de quien es la cola": 9.8 M, 8.7 M, 731 mil, 529 mil, 297 mil, 158 mil. Mismo formato, resultados muy distintos: hay que hacer varios intentos.
+- **La primera de una serie suele ser la mejor y luego baja:** comestible o no 7.6 M > 1.8 M > 40 mil > 28 mil; cinco sentidos 5.8 M > 1.4 M > 500 mil > 214 mil. Si dos partes seguidas bajan, cambiar de serie.
+- **Temas basicos ganan:** en Back To School pegan frutas (695 mil), verduras (433 mil), animales del mar (308 mil), numeros 1 a 9 (246 mil), utiles escolares (131 mil). No pegan flores, reptiles ni laboratorio (menos de 4 mil).
+- **En español y animado:** El Mundo de Pip, "¿Quien llama?", 16 s, 158 mil en 7 dias: puerta que se abre, pregunta gigante, animal asomandose, personaje sorprendido. Los de 45 s o mas de esa busqueda casi todos con menos de 7 mil; muchos canales nuevos con 26 a 140 vistas, como nosotros.
+- Portada: UNA pregunta de 2 a 4 palabras, letras enormes, UN objeto gigante; la respuesta apenas asomada.
+APLICAR: nuestra serie propia de adivinar parte de La caja. No copiar colas, puerta de Pip ni personajes. La pista se ve ENORME desde el cuadro 1, el niño tiene 1.5 s para contestar, respuesta con chiste. 3 adivinanzas por video, la ultima absurda.
+
+### Banco de ganchos (elegir 1 por episodio; escribir el primer segundo antes que lo demas)
+ADIVINA: 1 "¿Quien esta en mi panza?" (se ve la silueta y se mueve) 2 "¿De quien son estas patas?" (salen de la caja) 3 "¿Quien me mordio el sombrero?" (marca de dientes) 4 "¿Que hay debajo de mi pie?" 5 "¿Quien ronca?" (solo sonido y burbujas)
+FALTA ALGO: 6 "¡Se le perdieron los brazos!" 7 "¡Le robaron la nariz!" 8 "¡Solo le queda un diente!" 9 "Le falta una fruta a esta canasta"
+SALIO MAL: 10 "¡Esto NO es un perro!" 11 "¡Se puso los zapatos en la cabeza!" 12 "¡Le salio al reves!" 13 "Pidio una manzana y le llego esto"
+NO LO HAGAS: 14 "¡No lo despiertes!" 15 "¡No abras el refri!" 16 "¡No te rias!"
+CUENTA: 17 "¡Se esta inflando! 5, 4, 3..." 18 "¡Ya casi se cae!" 19 "Quedan 3 y se los esta comiendo"
+PARA PAPAS (solo texto de TikTok): 20 "¿Quien contesta primero, tu o tu peque?"
+ORDEN: 08 el 6 (falta algo, con invitacion dentro del chiste); 09 el 1 (adivina, serie nueva); 10 el 15 (frutas y verduras); 11 el 10; 12 el 2 (segunda de adivina). Al terminar el 12, comparar ADIVINA contra FALTA ALGO y quedarse con el que gane.
+HORA: despues del 09, probar TikTok entre 7 y 8 de la noche durante 3 dias sin cambiar nada mas. Los estudios no coinciden en la hora; se decide con nuestros datos.
+
 ## Reglas de YouTube que no se rompen (paginas de ayuda revisadas el 26 dic 2026)
 - Pedir que se suscriban o den like SI esta permitido (support.google.com/youtube/answer/3399767). Prohibido: comprar vistas o suscriptores, sub4sub, premios a cambio, y videos cuyo unico fin sea pedir suscripciones.
 - Contenido de plantilla o repetido en serie no gana dinero (answer/1311392). Por eso la invitacion va **en 1 de cada 3 videos, no en todos**, y cambian la historia, el escenario, la estructura y el final.
