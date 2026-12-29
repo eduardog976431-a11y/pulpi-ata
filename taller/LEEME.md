@@ -37,6 +37,15 @@ Medir: cuantos siguen en el segundo 3 (meta 70 %, lo mejor hoy es 63 %) y en el 
 - Portada: UNA pregunta de 2 a 4 palabras, letras enormes, UN objeto gigante; la respuesta apenas asomada.
 APLICAR: nuestra serie propia de adivinar parte de La caja. No copiar colas, puerta de Pip ni personajes. La pista se ve ENORME desde el cuadro 1, el niño tiene 1.5 s para contestar, respuesta con chiste. 3 adivinanzas por video, la ultima absurda.
 
+### De la transcripcion de Jenny Hoyos (29 dic 2026, youtube As7abwNhG7Y) y del canal de Pip
+- Cuatro videos infantiles revisados (cola parte 7, Pip, preposiciones, comestible) NO tienen subtitulos: no hay transcripcion que leer.
+- El Mundo de Pip tiene 76 suscriptores, comentarios apagados y 158 mil vistas en 7 dias con 15 s: un canal chico, animado y en español SI puede pegar.
+- **Mecanismo visible:** algo en pantalla que avanza y se nota cuanto falta (barra, contador 1-2-3, circulo que se cierra). Agregarlo desde el 08: contador de partes que faltan.
+- Dibujar primero el cuadro del gancho; si no se entiende sin sonido, cambiar la idea. Despues escribir las palabras.
+- Escribir la ultima linea antes de empezar. Terminar justo en el remate: cortar todo tiempo muerto del final (a ella un segundo le subio la retencion de 83 a 88 %).
+- "Pero / por eso" entre escenas, nunca "y luego".
+- Por plataforma, segun ella: TikTok denso, 10 a 20 s; YouTube con mas historia, cerca de 34 s. PRUEBA pendiente: despues del 12, una version de YouTube de 30 a 35 s con historia completa. No cambiar antes, para no mezclar pruebas.
+
 ### Banco de ganchos (elegir 1 por episodio; escribir el primer segundo antes que lo demas)
 ADIVINA: 1 "¿Quien esta en mi panza?" (se ve la silueta y se mueve) 2 "¿De quien son estas patas?" (salen de la caja) 3 "¿Quien me mordio el sombrero?" (marca de dientes) 4 "¿Que hay debajo de mi pie?" 5 "¿Quien ronca?" (solo sonido y burbujas)
 FALTA ALGO: 6 "¡Se le perdieron los brazos!" 7 "¡Le robaron la nariz!" 8 "¡Solo le queda un diente!" 9 "Le falta una fruta a esta canasta"
