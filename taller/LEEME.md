@@ -64,6 +64,11 @@ HORA: despues del 09, probar TikTok entre 7 y 8 de la noche durante 3 dias sin c
 - Siempre "creado para niños". Sin personajes, musica ni marcas de otros.
 - Si una idea cae en duda con estas reglas, no se publica y se le avisa al dueño.
 
+## DOMINGO 3 DE ENERO DE 2027: VIDEO LARGO (el dueño lo aprobo el 30 dic)
+- Archivo `videos/L01-colores-largo.mp4` (horizontal, 2:45), portada `portadas/L01-colores-largo.png`, codigo `taller/largo01_colores.py`.
+- Lo sube el otro chat (el de los ganchos) a las 9:20 am, solo a YouTube. **YouTube acepta 1 subida al dia: ese domingo el corto del dia va SOLO a TikTok.** No subir nada a YouTube el domingo antes que el largo.
+- Es una prueba de formato: comparar a los 7 dias vistas, origen (busqueda, sugeridos) y cuanto lo ven contra los cortos. No hacer otro largo hasta leerlo.
+
 ## Bitacora
 - 26 dic: lo corto retiene mas (17 s = 24 % lo termina; 55 s = 3 %). Cambio en el 5: 15 s y cierre "este boton si". Medir si el cierre hace que se salgan.
 - 27 dic: TikTok: colores 198 vistas (25 % lo termina), cara 141 (12 %), caja 98 (3 %), cosquillas 94 (3 %), boton recien subido. YouTube 36 en total. Competencia de frutas (YouTube, ordenado por vistas): Hermanos Balp 1.5 M, 25 s; Pinkfong helado 7.5 M, 18 s; del ultimo mes, Back To School 685 mil, 31 s, y Peekaboo Friends 435 mil, 42 s (corta la fruta). Lo que hacen: fruta grande y brillante desde el primer cuadro. Solo se vieron titulos, vistas, duracion y miniaturas, no los videos completos. UN cambio en el 6: final que se conecta con el inicio (otro hipo), para que se repita solo. Sin invitacion a suscribirse (toca en 1 de cada 3).
