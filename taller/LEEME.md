@@ -46,6 +46,15 @@ APLICAR: nuestra serie propia de adivinar parte de La caja. No copiar colas, pue
 - "Pero / por eso" entre escenas, nunca "y luego".
 - Por plataforma, segun ella: TikTok denso, 10 a 20 s; YouTube con mas historia, cerca de 34 s. PRUEBA pendiente: despues del 12, una version de YouTube de 30 a 35 s con historia completa. No cambiar antes, para no mezclar pruebas.
 
+### Investigacion del 31 dic 2026 (creadores y creatividad; leida en resumen, no los videos)
+- **YouTube tuvo una falla con los Shorts nuevos en 0 vistas** (aviso oficial del 21 dic 2026, support.google.com/youtube/thread/482113939; la marcaron arreglada el 21-22 dic). El 29 dic todavia habia creadores reportando Shorts nuevos con casi 0. Puede ser parte de lo nuestro (4 cortos en 0) o puede ser solo que el canal es nuevo: NO esta probado. **No borrar ni volver a subir. No decidir nada sobre YouTube con los cortos de diciembre.** Revisar alrededor del 14 de enero.
+- Paddy Galloway (estratega): primero el titulo y la portada, luego el video. Prueba del vistazo: si la portada no se entiende en 1 segundo, cambiarla. Maximo 3 elementos. Buscar videos que hicieron 3 veces lo normal de su canal. En su estudio de Shorts (2023), los que tenian menos de 60 % que se queda casi nunca pegaron; bien de 70 a 90 %.
+- Jason Vlogs (canal infantil, 23 M): crecio mas rapido al pasar de lecciones a HISTORIAS y retos. Portadas pensadas, no cualquier cuadro.
+- Ms Rachel: voz lenta, clara y con entusiasmo; lo que funciona no se cambia.
+- AIR Media-Tech (vende servicios, tomarlo con cuidado): una sola cosa por video; misma entrada; los papas en Mexico buscan con edad e idioma ("aprender los colores para niños de 2 años"); portada con cara feliz, una accion y un objeto.
+- PENDIENTE para despues del 12: probar UN corto con cancion original muy corta y pegajosa (las canciones son lo que los niños repiten). Musica nuestra, sin copiar.
+- Titulos de YouTube: probar incluir la edad en uno ("para niños de 2 a 5 años") y comparar vistas de busqueda.
+
 ### Banco de ganchos (elegir 1 por episodio; escribir el primer segundo antes que lo demas)
 ADIVINA: 1 "¿Quien esta en mi panza?" (se ve la silueta y se mueve) 2 "¿De quien son estas patas?" (salen de la caja) 3 "¿Quien me mordio el sombrero?" (marca de dientes) 4 "¿Que hay debajo de mi pie?" 5 "¿Quien ronca?" (solo sonido y burbujas)
 FALTA ALGO: 6 "¡Se le perdieron los brazos!" 7 "¡Le robaron la nariz!" 8 "¡Solo le queda un diente!" 9 "Le falta una fruta a esta canasta"
